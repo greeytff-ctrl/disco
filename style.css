@@ -1,0 +1,63 @@
+body {
+background-image:url(imag/back.jpg);
+background-size: cover;
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+margin: 0;
+min-height: 100vh;
+}
+
+.key {
+display:flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+color: rgb(255, 255, 255);
+margin: 1rem;
+border: 2px solid black;
+border-radius: 5px;
+padding: 1rem .5rem ;
+font-size: 1.5rem;
+background: rgba(0, 0, 0, 0.4);
+width: 80px;
+height: 100px;
+text-align: center;
+transition: all 0.3s;
+}
+
+
+.keys {
+display: flex ;
+align-items: center;
+justify-content: center;
+margin: auto;
+}
+
+
+span {
+display: block;
+align-items: center;
+justify-content: center;
+color: orange;
+}
+
+
+kbd {
+  display: block;
+  font-size: 40px;
+}
+
+.playing {
+  transform: scale(1.1);
+  border-color: orange;
+  box-shadow: 0, 0, 10px, orange;
+}
+
+.sound {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: orange;
+}
